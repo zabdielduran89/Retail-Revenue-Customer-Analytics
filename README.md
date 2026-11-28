@@ -7,7 +7,7 @@
 
 ---
 
-# 🇲🇽 Versión en español
+# Versión en español
 
 ## Descripción del proyecto
 
@@ -76,7 +76,7 @@ Junior Data Analyst | Python · SQL · Pandas · Tableau
 
 [GitHub](https://github.com/zabdielduran89) · [LinkedIn](https://www.linkedin.com/in/zabdiel-duran-munoz-data-analyst/)
 
-# 🇬🇧 English Version
+# English Version
 
 ## Project Overview
 
